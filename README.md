@@ -31,8 +31,8 @@ Display the original, lower contrast, and higher contrast images.
 Split the image (boy.jpg) into B, G, R components and display the channels
 
 ## Program Developed By:
-- **Name:** PRASANTH T
-- **Register Number:** 212224040243
+- **Name:** SANTHOSHKUMAR.P
+- **Register Number:** 212224040295
 
   ### Ex. No. 01
 
